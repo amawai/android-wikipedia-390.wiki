@@ -11,6 +11,10 @@ The following will include team meeting dates and summaries of meeting discussio
 ## Sprint 1
 ### Tuesday, January 16th
 Discussion about the first couple of stories. Assignment of tasks and story points (planning poker).
+
+### Monday, January 22nd
+Discussion about splitting up files up in order to create diagram and update on team's progress.
+
 ## Sprint 2 (Release 1)
 ## Sprint 3
 ## Sprint 4 (Release 2)
