@@ -9,11 +9,14 @@ The following will include team meeting dates and summaries of meeting discussio
  
 
 ## Sprint 1
-### Tuesday, January 16th
+####  Tuesday, January 16th
 Discussion about the first couple of stories. Assignment of tasks and story points (planning poker).
 
-### Monday, January 22nd
+#### Monday, January 22nd
 Discussion about splitting up files up in order to create diagram and update on team's progress.
+
+#### Wednesday, January 24th
+Looking over designated "important" folders to facilitate construction of the architecture (component) diagram. Debate occurs over some of the important files--it was decided that everybody will individually draw a rough draft of the diagram and will reconvene later on in the week to complete the final version.
 
 ## Sprint 2 (Release 1)
 ## Sprint 3
