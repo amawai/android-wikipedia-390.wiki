@@ -15,6 +15,9 @@ Discussion about the first couple of stories. Assignment of tasks and story poin
 #### Monday, January 22nd
 Discussion about splitting up files up in order to create diagram and update on team's progress.
 
+#### Tuesday, January 23rd
+Discussion about the new feature for sprint 2: decided on keeping the "share button for On This Day" and "notification with a way (toggle) to turn it off". It was decided that the night of the 23rd, everybody will look through the folders and decide which folders seem most relevant/important for future features. 
+
 #### Wednesday, January 24th
 Looking over designated "important" folders to facilitate construction of the architecture (component) diagram. Debate occurs over some of the important files--it was decided that everybody will individually draw a rough draft of the diagram and will reconvene later on in the week to complete the final version.
 
