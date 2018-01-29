@@ -21,6 +21,9 @@ Discussion about the new feature for sprint 2: decided on keeping the "share but
 #### Wednesday, January 24th
 Looking over designated "important" folders to facilitate construction of the architecture (component) diagram. Debate occurs over some of the important files--it was decided that everybody will individually draw a rough draft of the diagram and will reconvene later on in the week to complete the final version.
 
+#### Monday, January 29th
+Sprint 1 wrap-up (diagrams). Planning poker for 2nd iteration features. 
+
 ## Sprint 2 (Release 1)
 ## Sprint 3
 ## Sprint 4 (Release 2)
