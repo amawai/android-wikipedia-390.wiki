@@ -40,6 +40,27 @@ Post Meeting with Max:
 #### Monday, February 6th
 Discussion about the progress of the feature implementations and the setting of deadlines for their completion before the release one meeting next week.
 
+#### Tuesday, February 7th
+Met with the TA Max.  
+ 
+So far there's 1 PR with a review.  
+    -->Make sure there's a test.   
+    -->When accepting a PR, say what you're accepting about it.  
+    -->PRs should be tests - either just a test, or source code + test  
+    -->Person who modified/ created the method for a feature should be the one to write the test  
+    -->Instrumented tests are bonus  
+
+Meeting will take place during spring break - need just 3 students to show up  
+    -->This is the graded meeting  
+
+Spring 3 and 4 by next week, have stories pre-planned  
+    -->You can choose big features now
+   
+Code will be looked into detail and graded during the release meeting  
+    -->But should be finished for next week (code submitted after next Tuesday will not be looked at)  
+
+Professor will send a message on Moodle for times to meet (Probably 11-11:30 Wednesday) 
+
 ## Sprint 3
 ## Sprint 4 (Release 2)
 ## Sprint 5
