@@ -24,6 +24,7 @@ Looking over designated "important" folders to facilitate construction of the ar
 #### Monday, January 29th
 Sprint 1 wrap-up (diagrams). Planning poker for 2nd iteration features. 
 
+## Sprint 2 (Release 1)
 #### Tuesday, January 30th
 Meeting with Max:  
 -Marked on unit tests, UI tests are a bonus (90% is asked for, 10% is bonus)    
@@ -36,8 +37,9 @@ Post Meeting with Max:
 -Added priority to tasks     
 -Divided and assigned tasks among members  
 
+#### Monday, February 6th
+Discussion about the progress of the feature implementations and the setting of deadlines for their completion before the release one meeting next week.
 
-## Sprint 2 (Release 1)
 ## Sprint 3
 ## Sprint 4 (Release 2)
 ## Sprint 5
