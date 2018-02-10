@@ -37,10 +37,10 @@ Post Meeting with Max:
 -Added priority to tasks     
 -Divided and assigned tasks among members  
 
-#### Monday, February 6th
+#### Monday, February 5th
 Discussion about the progress of the feature implementations and the setting of deadlines for their completion before the release one meeting next week.
 
-#### Tuesday, February 7th
+#### Tuesday, February 6th
 Met with the TA Max.  
  
 So far there's 1 PR with a review.  
@@ -60,6 +60,12 @@ Code will be looked into detail and graded during the release meeting
     -->But should be finished for next week (code submitted after next Tuesday will not be looked at)  
 
 Professor will send a message on Moodle for times to meet (Probably 11-11:30 Wednesday) 
+
+#### Wednesday, February 7th
+Talked about issues with the current pull request and problems that have come up in implementing the notifications drawer feature. Also discussed the kinds of tests that need to be added.
+
+#### Friday, February 9th
+Discussion about what big feature(s) we would like to add in sprints 3 and 4.
 
 ## Sprint 3
 ## Sprint 4 (Release 2)
