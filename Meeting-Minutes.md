@@ -53,7 +53,7 @@ So far there's 1 PR with a review.
 Meeting will take place during spring break - need just 3 students to show up  
     -->This is the graded meeting  
 
-Spring 3 and 4 by next week, have stories pre-planned  
+Sprint 3 and 4 by next week, have stories pre-planned  
     -->You can choose big features now
    
 Code will be looked into detail and graded during the release meeting  
