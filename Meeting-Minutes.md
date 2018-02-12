@@ -67,6 +67,9 @@ Talked about issues with the current pull request and problems that have come up
 #### Friday, February 9th
 Discussion about what big feature(s) we would like to add in sprints 3 and 4.
 
+#### Monday, February 12th
+Future feature discussion, working on testing
+
 ## Sprint 3
 ## Sprint 4 (Release 2)
 ## Sprint 5
