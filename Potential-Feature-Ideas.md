@@ -15,7 +15,7 @@ Take picture of something and IBM Watson API determines its identity and searche
 Searching yields no NSFW content
 
 #### Chatbox for articles
-Find an article interesting and chat about it with others perusing that same article
+Find an interesting article and chat about it with others perusing that same article
 
 #### Trip Planner 
-Similar to nearby in that it will highlight important articles in that area
+Similar to nearby in that it will highlight important articles in that area (relevant historical data, interesting things to do)
