@@ -73,11 +73,9 @@ Future feature discussion, working on testing
 ## Sprint 3
 
 #### Tuesday, February 13th
-Who's going to the meeting on Wednesday?
-
-Deciding on tests to send to Max
-
-Sprint/release planning
+Talked about who is going to the Release one meeting next Wednesday and decided on the main tests to send to Max for the first release.  
+    
+Sprint/release planning: discussed the scope of the trip planner feature and the different implementation approaches that can be taken for it in the next release. Also, discussed user stories and their task breakdowns for the the trip planner and private browsing features for this sprint. 
 
 ## Sprint 4 (Release 2)
 ## Sprint 5
