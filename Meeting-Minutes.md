@@ -71,6 +71,12 @@ Discussion about what big feature(s) we would like to add in sprints 3 and 4.
 Future feature discussion, working on testing
 
 ## Sprint 3
+
+#### Tuesday, February 13th
+Who's going to the meeting on Wednesday?
+Deciding on tests to send to Max
+Sprint/release planning
+
 ## Sprint 4 (Release 2)
 ## Sprint 5
 ## Sprint 6 (Release 3)
