@@ -74,7 +74,9 @@ Future feature discussion, working on testing
 
 #### Tuesday, February 13th
 Who's going to the meeting on Wednesday?
+
 Deciding on tests to send to Max
+
 Sprint/release planning
 
 ## Sprint 4 (Release 2)
