@@ -4,6 +4,7 @@ The following includes the architecture recovered from the Wikipedia android app
 * [main](#main) 
 * [baseactivity](#baseactivity) 
 * [onthisday](#onthisday) 
+* [settingspreferenceloader](#settingspreferenceloader) 
 * [notifications](#notifications) 
 
 **[Component Diagrams](#component-diagrams)**
@@ -17,7 +18,7 @@ The following includes the architecture recovered from the Wikipedia android app
 
 ## Class Diagrams
 
-Only the class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.
+Only the class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, wikipedia/settings/basepreferenceloader (as well as) settingspreferenceloader) and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.
 
 ### main 
 ![mainClassDiagram](https://imgur.com/GJwVYt0.png)
@@ -27,6 +28,9 @@ Only the class diagrams for the wikipedia/main, wikipedia/activity/baseactivity,
 
 ### onthisday 
 ![OnThisDayClassDiagram](https://imgur.com/Ma2i0lq.png)
+
+### settingspreferenceloader 
+![SettingsPreferenceLoader](https://imgur.com/E6RBFCz.png)
 
 ### notifications 
 ![notificationsClassDiagram](https://imgur.com/ndSlVAd.png)
