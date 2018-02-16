@@ -2,6 +2,7 @@ The following includes the architecture recovered from the Wikipedia android app
    
 **[Class Diagrams](#class-diagrams)**
 * [main](#main) 
+* [baseactivity](#baseactivity) 
 * [onthisday](#onthisday) 
 * [notifications](#notifications) 
 
@@ -16,10 +17,13 @@ The following includes the architecture recovered from the Wikipedia android app
 
 ## Class Diagrams
 
-Only the class diagrams for the wikipedia/main, wikipedia/feed/onthisday, and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.
+Only the class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.
 
 ### main 
 ![mainClassDiagram](https://imgur.com/GJwVYt0.png)
+
+### baseactivity
+![baseActivityDiagram](https://imgur.com/Zh1sZnT.png) 
 
 ### onthisday 
 ![OnThisDayClassDiagram](https://i.imgur.com/DAiUVAj.png)
