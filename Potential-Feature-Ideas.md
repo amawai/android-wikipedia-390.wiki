@@ -1,9 +1,8 @@
-#### Private Browsing
+#### Private Browsing (will be done in Sprint 4)
 Enter private mode, browse without having articles saved in history log
 
-
-#### Share Saved Reading List
-Save items in reading lists and share them with your friends / whoever
+#### Share Saved Reading List (will be done in Sprint 3)
+Save items in reading lists and share them to external services
 
 #### Rating Articles
 Do you like this article, think it's informational or find that the information is accurate? Give it a rating!
@@ -17,5 +16,5 @@ Searching yields no NSFW content
 #### Chatbox for articles
 Find an interesting article and chat about it with others perusing that same article
 
-#### Trip Planner 
-Similar to nearby in that it will highlight important articles in that area (relevant historical data, interesting things to do)
+#### Trip Planner (will done during sprints 3 and 4)
+Similar to nearby in that it will highlight important articles in that area (relevant historical data, interesting things to do) and will allow a user to plan a trip accordingly
