@@ -75,7 +75,10 @@ Future feature discussion, working on testing
 #### Tuesday, February 13th
 Talked about who is going to the Release one meeting next Wednesday and decided on the main tests to send to Max for the first release.  
     
-Sprint/release planning: discussed the scope of the trip planner feature and the different implementation approaches that can be taken for it in the next release. Also, discussed user stories and their task breakdowns for the the trip planner and private browsing features for this sprint. 
+Sprint/release planning: discussed the scope of the trip planner feature and the different implementation approaches that can be taken for it in the next release. Also, discussed user stories and their task breakdowns for the the trip planner and private browsing features for this sprint.
+
+#### Thursday, February 15th 
+Decided to implement the share reading list feature instead of private browsing for this sprint and assigned story points, priority and risk to each of the stories.
 
 ## Sprint 4 (Release 2)
 ## Sprint 5
