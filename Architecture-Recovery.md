@@ -26,7 +26,7 @@ Only the class diagrams for the wikipedia/main, wikipedia/activity/baseactivity,
 ![baseActivityDiagram](https://imgur.com/Zh1sZnT.png) 
 
 ### onthisday 
-![OnThisDayClassDiagram](https://i.imgur.com/DAiUVAj.png)
+![OnThisDayClassDiagram](https://imgur.com/Ma2i0lq.png)
 
 ### notifications 
 ![notificationsClassDiagram](https://imgur.com/ndSlVAd.png)
