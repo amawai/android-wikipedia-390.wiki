@@ -18,3 +18,27 @@ The following will include the mockups of the features for the 3 releases.
 ![Notification Drawer](https://i.imgur.com/TxDj2aZ.png)
 
 ## Sprint 3
+For a interactive view of the prototype for the trip planner, check out the following: [Mockup for UI Trip Planning Setup](https://xd.adobe.com/view/d7138b60-fd1c-4ca7-af7f-3dd1ac7cbf00/screen/32d84fbe-f2e7-4765-a883-467dd4412550/Custom-Size-3?fullscreen).  
+### Dashboard View of Trip Planner
+![TripOverall](https://imgur.com/AsSufiZ.png)  
+
+### Screen by Screen View of Trip Planner
+![Trip1](https://imgur.com/hNuexOk.png)  
+
+![Trip2](https://imgur.com/ncee4k3.png)  
+
+![Trip3](https://imgur.com/UGt2EEe.png)  
+
+![Trip4](https://imgur.com/VUB9kOU.png)  
+
+![Trip5](https://imgur.com/R5OA98W.png)  
+
+![Trip6](https://imgur.com/eAXJYhr.png) 
+ 
+![Trip7](https://imgur.com/NkHdT3W.png) 
+ 
+![Trip8](https://imgur.com/W15QGHH.png) 
+ 
+![Trip9](https://imgur.com/AZdjeLU.png) 
+ 
+![Trip10](https://imgur.com/KCu7Rpe.png)  
