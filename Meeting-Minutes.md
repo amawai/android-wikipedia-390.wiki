@@ -80,6 +80,9 @@ Sprint/release planning: discussed the scope of the trip planner feature and the
 #### Thursday, February 15th 
 Decided to implement the share reading list feature instead of private browsing for this sprint and assigned story points, priority and risk to each of the stories.
 
+#### Tuesday, February 20th 
+Discussion about Release 1 presentation
+
 ## Sprint 4 (Release 2)
 ## Sprint 5
 ## Sprint 6 (Release 3)
