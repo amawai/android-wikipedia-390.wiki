@@ -81,7 +81,15 @@ Sprint/release planning: discussed the scope of the trip planner feature and the
 Decided to implement the share reading list feature instead of private browsing for this sprint and assigned story points, priority and risk to each of the stories.
 
 #### Tuesday, February 20th 
-Discussion about Release 1 presentation
+Discussion about Release 1 presentation and prototype for the Trip Planner
+
+#### Wednesday, February 21th 
+Feedback for Release 1 after meeting:   
+* Explain rationale for commits, always reference issue for commit (these should be set as the minimum requirements for commits)  
+* Start a hard policy for pull requests (minimum 2 reviewers that need to accept a pull request before it is merged will be the team's approach)  
+* Update the pipeline travis; i.e. adjust travis so that it pops out notifications in the cases of failed builds or when other such issues are encountered
+
+The sprint 3 deadline is next Friday (March 2nd), and there was a discussion about how to efficiently go about implementing the features.  
 
 ## Sprint 4 (Release 2)
 ## Sprint 5
