@@ -94,6 +94,9 @@ The sprint 3 deadline is next Friday (March 2nd), and there was a discussion abo
 #### Saturday, February 24th
 Discussed the most effective way to go about setting up the trip planner for the Sprint 3 deadline and considered moving the share reading list feature to the next sprint as the trip planner set-up has taken more time than anticipated.
 
+#### Tuesday, February 27th
+Talked about and ultimately decided to push the reading list feature for the next sprint given that the trip planner setup ended up being more difficult and requiring more of the group members than initially planned. A new task list was composed (with the entirety of the team now working on this feature) and can be seen in the the trip planner setup story issue. Also, discussed the need for UI tests given that a new activity and fragments are being created. 
+
 ## Sprint 4 (Release 2)
 ## Sprint 5
 ## Sprint 6 (Release 3)
