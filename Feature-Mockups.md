@@ -66,3 +66,7 @@ For a interactive view of the prototype for the trip planner, check out the foll
 
 ### Share Reading List Button
 ![Share reading list](https://imgur.com/aEU84he.png)
+
+## Sprint 4 (Release 2)
+## Sprint 5
+## Sprint 6 (Release 3)
