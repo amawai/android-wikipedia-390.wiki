@@ -1,7 +1,7 @@
 #### Private Browsing (will be done in sprint 4)
 Enter private mode, browse without having articles saved in history log
 
-#### Share Saved Reading List (will be done in sprint 4)
+#### Share Saved Reading List (will be done in sprint 3)
 Save items in reading lists and share them to external services
 
 #### Rating Articles
