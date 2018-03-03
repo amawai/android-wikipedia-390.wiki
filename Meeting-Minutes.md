@@ -97,6 +97,9 @@ Discussed the most effective way to go about setting up the trip planner for the
 #### Tuesday, February 27th
 Talked about and pushing the reading list feature for the next sprint given that the trip planner setup ended up being more difficult and requiring more of the group members than initially planned. In fact, this additional feature was originally meant to make sure that the team as a whole had enough work and to facilitate an even distribution of commits. Nevertheless, the story was kept on for this sprint. A new task list was composed (with the entirety of the team now working on this feature) and can be seen in the the trip planner setup story issue. Also, discussed the need for UI tests given that a new activity and fragments are being created. 
 
+#### Thursday, March 1st
+Discussed progress on different aspects of the trip planner setup implementation testing. Made sure everyone was on track.
+
 ## Sprint 4 (Release 2)
 ## Sprint 5
 ## Sprint 6 (Release 3)
