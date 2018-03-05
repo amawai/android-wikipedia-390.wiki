@@ -100,6 +100,9 @@ Talked about and pushing the reading list feature for the next sprint given that
 #### Thursday, March 1st
 Discussed progress on different aspects of the trip planner setup implementation testing. Made sure everyone was on track.
 
+#### Sunday, March 4th
+Discussed trip planner setup subtasks, issues encountered and ways to integrate the tasks into a cohesive functional unit.
+ 
 ## Sprint 4 (Release 2)
 ## Sprint 5
 ## Sprint 6 (Release 3)
