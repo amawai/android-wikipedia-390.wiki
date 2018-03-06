@@ -118,7 +118,7 @@ Main talking points:
 -->Importance of the implementation of end-to-end (espresso) tests for the second release  
 -->Develop and enforce a policy for coding conventions (naming)  
 
-Discussed/ organized the stories and tasks for Sprint 4.  
+Discussed/ organized the stories and tasks for Sprint 4. Also, considered addressing minor issues with the share reading list and trip planner setup.
 
 ## Sprint 5
 ## Sprint 6 (Release 3)
