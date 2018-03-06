@@ -1,4 +1,4 @@
-#### Private Browsing (will be done in sprint 4)
+#### Private Browsing (will be done in release 3)
 Enter private mode, browse without having articles saved in history log
 
 #### Share Saved Reading List (will be done in sprint 3)
