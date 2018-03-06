@@ -1,8 +1,7 @@
 The following will include the mockups of the features for the 3 releases. 
 
 [Sprint 2 (Release 1)](#sprint-2-release-1)  
-[Sprint 3](#sprint-3)   
-[Sprint 4 (Release 2)](#sprint-4-release-2)   
+[Sprints 3 and 4 (Release 2)](#sprints-3-and-4-release-2)   
 [Sprint 5](#sprint-5)     
 [Sprint 6 (Release 3)](#sprint-6-release-3) 
   
@@ -17,8 +16,10 @@ The following will include the mockups of the features for the 3 releases.
 ### On This Day Notification Drawer
 ![Notification Drawer](https://i.imgur.com/TxDj2aZ.png)
 
-## Sprint 3
-For a interactive view of the prototype for the trip planner, check out the following: [Mockup for UI Trip Planning Setup](https://xd.adobe.com/view/d7138b60-fd1c-4ca7-af7f-3dd1ac7cbf00/screen/32d84fbe-f2e7-4765-a883-467dd4412550/Custom-Size-3?fullscreen).  
+## Sprints 3 and 4 (Release 2)
+These are the mockups for the Trip Planner and Share Reading List features.
+
+For an interactive view of the prototype for the trip planner, check out the following: [Mockup for UI Trip Planning Setup](https://xd.adobe.com/view/d7138b60-fd1c-4ca7-af7f-3dd1ac7cbf00/screen/32d84fbe-f2e7-4765-a883-467dd4412550/Custom-Size-3?fullscreen).  
 
 ### Dashboard View of Trip Planner
 ![TripOverall](https://imgur.com/AsSufiZ.png)  
@@ -67,6 +68,5 @@ For a interactive view of the prototype for the trip planner, check out the foll
 ### Share Reading List Button
 ![Share reading list](https://imgur.com/aEU84he.png)
 
-## Sprint 4 (Release 2)
 ## Sprint 5
 ## Sprint 6 (Release 3)
