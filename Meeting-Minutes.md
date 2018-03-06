@@ -98,7 +98,7 @@ Discussed the most effective way to go about setting up the trip planner for the
 Talked about and pushing the reading list feature for the next sprint given that the trip planner setup ended up being more difficult and requiring more of the group members than initially planned. In fact, this additional feature was originally meant to make sure that the team as a whole had enough work and to facilitate an even distribution of commits. Nevertheless, the story was kept on for this sprint. A new task list was composed (with the entirety of the team now working on this feature) and can be seen in the the trip planner setup story issue. Also, discussed the need for UI tests given that a new activity and fragments are being created. 
 
 #### Thursday, March 1st
-Discussed progress on different aspects of the trip planner setup implementation testing. Made sure everyone was on track.
+Discussed progress on different aspects of the trip planner setup implementation and testing. Made sure everyone was on track.
 
 #### Sunday, March 4th
 Discussed trip planner setup subtasks, issues encountered and ways to integrate the tasks into a cohesive functional unit.
@@ -107,6 +107,19 @@ Discussed trip planner setup subtasks, issues encountered and ways to integrate 
 Discussed demo plan and about future of trip planner for Sprint 4 (i.e. additional functionality, propagating trip data to fragments, etc.) 
 
 ## Sprint 4 (Release 2)
+
+#### Tuesday, March 6th
+
+Met with the TA Max.    
+Main talking points:  
+-->Ensure that theres an even distribution of tasks (and proof of this shared work on Github)      
+-->Push the Private Browsing feature to the next release and add story points instead to the travis pipeline implementation and refactoring of Sprint 3 trip planner code  
+-->Consider breaking the tasks within each story into separate issues to better keep track of what team members are responsible for. Assign risk and story points to each of said tasks to improve the team's current planning  
+-->Importance of the implementation of end-to-end (espresso) tests for the second release  
+-->Develop and enforce a policy for coding conventions (naming)  
+
+Discussed/ organized the stories and tasks for Sprint 4.  
+
 ## Sprint 5
 ## Sprint 6 (Release 3)
 
