@@ -102,7 +102,10 @@ Discussed progress on different aspects of the trip planner setup implementation
 
 #### Sunday, March 4th
 Discussed trip planner setup subtasks, issues encountered and ways to integrate the tasks into a cohesive functional unit.
- 
+
+#### Monday, March 5th
+Discussed demo plan and about future of trip planner for Sprint 4 (i.e. additional functionality, propagating trip data to fragments, etc.) 
+
 ## Sprint 4 (Release 2)
 ## Sprint 5
 ## Sprint 6 (Release 3)
