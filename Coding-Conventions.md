@@ -56,6 +56,9 @@ Good
 <string name="error_message_map">Map loading failed</string>
 ```
 
+## Layouts
+For UI, avoid nested views: use ConstraintLayout when possible  
+Check [this](https://developer.android.com/training/constraint-layout/index.html) out for more information.
 
 
 Inspired by [this reference](https://github.com/futurice/android-best-practices)  
