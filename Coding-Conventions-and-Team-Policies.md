@@ -1,0 +1,79 @@
+# Conventions To Follow
+
+The following conventions are inspired by [this reference](https://github.com/futurice/android-best-practices).   
+This coding style guide has been adopted for [Java](https://github.com/twitter/commons/blob/master/src/java/com/twitter/common/styleguide.md), the core language of the application.
+
+## Naming
+Follow the convention of prefixing the type, as in `type_foo_bar.xml`. Examples: `fragment_contact_details.xml, view_primary_button.xml, activity_main.xml.`  
+Similarly, this convention applies to ids: `feature_button_next`.
+
+## File Structure
+Organize files by feature, with subdirectories if applicable.
+```
+project
+│   README.md
+│
+└───travel
+│   │   
+│   │
+│   └───database
+│   |
+│   │
+│   └───destinationpicker
+│       │   file111.txt
+│       │   file112.txt
+│       │   ...
+│   
+└───privatebrowsing
+    │   file021.txt
+    │   file022.txt
+```
+
+
+## Binding
+Use ButterKnife to bind XML elements to Java variables.   
+```java
+@BindView(R.id.id_of_thing)
+```
+Do not use 
+```java
+variable.findViewById(R.id.id_of_thing)
+```
+
+
+## strings.xml
+Any text that appears in the application should be added as string resources. Naming convention applies.
+
+Bad
+
+```xml
+<string name="network_error">Network error</string>
+<string name="call_failed">Call failed</string>
+<string name="map_failed">Map loading failed</string>  
+```
+Good
+
+```xml
+<string name="error_message_network">Network error</string>
+<string name="error_message_call">Call failed</string>
+<string name="error_message_map">Map loading failed</string>
+```
+
+## Layouts
+For UI, avoid nested views: use ConstraintLayout when possible.  
+Check [this](https://developer.android.com/training/constraint-layout/index.html) out for more information on this type of layout.
+
+# Team Policies
+
+The following policies will indicate the minimum requirements and expectations that are to be followed for project management and planning purposes. If these are not meant, they will either be edited by monitors (team leader: **@amawai** or **@jadmalek**)
+
+## Pull Requests
+Every pull request must have the following:
+* Reference the task (if a separate issue has been made) or user story being addressed
+* Minimum of 2 reviewers and 2 approvals for the pull request to be merged
+* Minimum of 2 comments in code and 1 overall comment (whether it is for an approval or request for changes) per reviewer. Comments such as this looks good, runs fine, good job, etc. will be indicated as insufficient. 
+* Label the pull request with the feature being implemented and the Sprint in question. If the pull request is for an environment fix, label it as such. 
+
+## Making Issues for Tasks of a User Story 
+
+## Commits
