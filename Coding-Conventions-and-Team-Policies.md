@@ -8,7 +8,7 @@ Follow the convention of prefixing the type, as in `type_foo_bar.xml`. Examples:
 Similarly, this convention applies to ids: `feature_button_next`.
 
 ## File Structure
-Organize files by feature, with subdirectories if applicable.
+Organize files by feature, with subdirectories, if applicable.
 ```
 project
 │   README.md
@@ -31,7 +31,7 @@ project
 
 
 ## Binding
-Use ButterKnife to bind XML elements to Java variables.   
+Use ButterKnife to bind XML elements to Java variables   
 ```java
 @BindView(R.id.id_of_thing)
 ```
