@@ -81,7 +81,7 @@ For sprints 4 to 6 (releases 2 and 3, separate issues will be made for each task
 * Reference the user story
 * Assignee (maximum 1 person for traceability). Otherwise, do not break apart the story issue into separate task issues
 * Risk assessment (high, medium or low)
-* Priority ass
+* Priority assignment
 * Number of Story Points 
 * Applicable labels, namely the Sprint and Feature (or environment, documentation, etc. if the task can be categorized as such).
 * Add it to the "To do" in Projects
