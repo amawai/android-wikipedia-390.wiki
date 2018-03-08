@@ -33,7 +33,7 @@ project
 ## Binding
 Use ButterKnife to bind XML elements to Java variables   
 ```java
-@BindView(R.id.id_of_thing)
+@BindView(R.id.id_of_thing) TextView textVariable;
 ```
 Do not use 
 ```java
