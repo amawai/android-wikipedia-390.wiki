@@ -83,8 +83,8 @@ For sprints 4 to 6 (releases 2 and 3), separate issues will be made for each tas
 * Risk assessment (high, medium or low)
 * Priority assignment
 * Number of story points 
-* Applicable labels, namely the Sprint and Feature (or simply add the label environment, documentation, etc. if the task can be categorized as such)
-* Add it to the "To do" in "Projects"
+* Applicable labels, namely task and the feature type (or simply add the label environment, documentation, etc. if the task can be categorized as such)
+* Add it to the "To do" in "Projects" and indicate the "Sprint"
 
 ## Commits
 Each and every single commit needs to consist of the following:
