@@ -120,6 +120,9 @@ Main talking points:
 
 Discussed/ organized the stories and tasks for Sprint 4. Also, considered addressing minor issues with the share reading list and trip planner setup.
 
+#### Thursday, March 8th
+Discussed ideas about the separation of the pipeline for travis, addition of UI tests and how to organize the enhancement of the trip planner. 
+
 ## Sprint 5
 ## Sprint 6 (Release 3)
 
