@@ -75,6 +75,8 @@ Every pull request must have the following:
 * Minimum of 2 comments in code and 1 overall comment (whether it is for an approval or request for changes) per reviewer Comments such as this looks good, runs fine, good job, etc. will be indicated as insufficient
 * Label the pull request with the feature being implemented and the sprint in question. If the pull request is for an environment fix, label it as such
 
+Reviewers assigned to pull requests need to address them (comment, approve, etc.) within one day of the pull requests' creation. 
+
 ## Making Issues for Tasks of a User Story 
 For sprints 4 to 6 (releases 2 and 3), separate issues will be made for each task of a user story issue. These task issues need to have the following:
 
