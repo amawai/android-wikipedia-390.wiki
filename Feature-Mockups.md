@@ -65,13 +65,13 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 ***
 
-### Share Planned Trip (will go to similar screen as share reading list portrayed below)
+### Share Planned Trip (will go to similar screen as share reading list depicted below)
 
 ![Share1](https://imgur.com/fh2q0gE.png)
 
 ***
 
-## Share Reading List Feature (Button and Resulting Screens)
+## Share Reading List Feature (Functionality Workflow)
 
 ![ShareReadingList1](https://imgur.com/FOxSlzz.png)
 
