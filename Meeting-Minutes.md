@@ -126,6 +126,9 @@ Discussed ideas about the separation of the pipeline for travis, addition of UI 
 #### Sunday, March 11th
 Talked about the finalization of trip integration, which has been causing some issues along with the best way to deal with trip database handling (both for the trip planners). Also, set internal deadlines for the tasks and stories for Sprint 4.
 
+#### Tuesday, March 13th
+Talked about the progression of enhancement tasks and stumbling blocks experienced during the implementation attempts. Figured out ways to smooth conflicts and complications over.
+
 ## Sprint 5
 ## Sprint 6 (Release 3)
 
