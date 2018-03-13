@@ -18,13 +18,18 @@ The following includes the architecture recovered from the Wikipedia android app
 
 ## Class Diagrams
 
-Only the class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, wikipedia/settings/settingspreferenceloader (as well as the basepreferenceloader) and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.
+The class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, wikipedia/settings/settingspreferenceloader (as well as the basepreferenceloader) and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.  
+_Will add those for release 2, as indicated below._
 
 ### main 
 ![mainClassDiagram](https://imgur.com/GJwVYt0.png)
 
 ### baseactivity
 ![baseActivityDiagram](https://imgur.com/Zh1sZnT.png) 
+
+## Release 1 Feature Main Architecture Additions 
+
+Changes were also made to the main and activity (namely the baseactivity.class java) packages shown above.
 
 ### onthisday 
 ![OnThisDayClassDiagram](https://imgur.com/Ma2i0lq.png)
@@ -35,9 +40,14 @@ Only the class diagrams for the wikipedia/main, wikipedia/activity/baseactivity,
 ### notifications 
 ![notificationsClassDiagram](https://imgur.com/ndSlVAd.png)
 
+## Release 2 Feature Main Architecture Additions 
+
+_Will illustrate the class diagrams for the travel package as well as those depicting the relevant changes made to implement the sharing of a reading list functionality._
+
 ## Component Diagrams
 
-The diagram below depicts a holistic view of the main components within the aforementioned wikipedia subdirectory deemed important to illustrate and are likely to be modified in the upcoming sprints.
+The diagram below depicts a holistic view of the main components within the aforementioned wikipedia subdirectory deemed important to illustrate. As this is an overview, the changes made for feature implementations will mainly be depicted in the class diagrams above. 
+
 ### Overall View of Main Components
 ![OverallComponentDiagram](https://imgur.com/5S5hhpP.png)
 
