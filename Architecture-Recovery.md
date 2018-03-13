@@ -16,7 +16,7 @@ The following includes the architecture recovered from the Wikipedia android app
 * [media Component](#media-component) 
 * [util Component](#util-component)
 
-## Class Diagrams
+# Class Diagrams
 
 The class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, wikipedia/settings/settingspreferenceloader (as well as the basepreferenceloader) and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.  
 _Will add those for release 2, as indicated below._
@@ -44,7 +44,7 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 
 _Will illustrate the class diagrams for the travel package as well as those depicting the relevant changes made to implement the sharing of a reading list functionality._
 
-## Component Diagrams
+# Component Diagrams
 
 The diagram below depicts a holistic view of the main components within the aforementioned wikipedia subdirectory deemed important to illustrate. As this is an overview, the changes made for feature implementations will mainly be depicted in the class diagrams above. 
 
