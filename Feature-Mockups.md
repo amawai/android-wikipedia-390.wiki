@@ -21,10 +21,12 @@ These are the mockups for the Trip Planner and Share Reading List features.
 
 For an interactive view of the prototype for the trip planner, check out the following: [Mockup for UI Trip Planning Setup](https://xd.adobe.com/view/d7138b60-fd1c-4ca7-af7f-3dd1ac7cbf00/screen/32d84fbe-f2e7-4765-a883-467dd4412550/Custom-Size-3?fullscreen).  
 
-## Dashboard Initial Design of the Trip Planner Screens
+## Trip Planner Feature
+
+### Dashboard Initial Design of the Trip Planner Screens
 ![TripOverall](https://imgur.com/AsSufiZ.png)  
 
-## Screen by Screen View of Trip Planner
+### Screen by Screen View of Trip Planner
 ![Trip1](https://imgur.com/hNuexOk.png)  
 
 ***
@@ -45,7 +47,7 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 ***  
 
-## Potential Alternative View for Departure Screen
+### Potential Alternative View for Departure Screen
 
 ![Trip6](https://imgur.com/eAXJYhr.png) 
 
@@ -63,11 +65,14 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 ***
 
-## Share Planned Trip (will go to similar screen as share reading list portrayed below)
+### Share Planned Trip (will go to similar screen as share reading list portrayed below)
 
 ![Share1](https://imgur.com/fh2q0gE.png)
 
-## Share Reading List Feature Button and Resulting Screens
+***
+
+## Share Reading List Feature (Button and Resulting Screens)
+
 ![ShareReadingList1](https://imgur.com/FOxSlzz.png)
 
 ***
