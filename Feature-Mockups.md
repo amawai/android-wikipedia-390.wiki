@@ -63,7 +63,11 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 ***
 
-### Share Reading List Button
+### Share Planned Trip (will go to similar screen as share reading list portrayed below)
+
+![Share1](https://imgur.com/fh2q0gE.png)
+
+### Share Reading List Feature Button
 ![Share reading list](https://imgur.com/aEU84he.png)
 
 ## Sprint 5
