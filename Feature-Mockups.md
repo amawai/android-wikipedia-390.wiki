@@ -41,9 +41,11 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 ***
 
-![Trip5](https://imgur.com/R5OA98W.png)
+![Trip5](https://imgur.com/R5OA98W.png) 
 
 ***  
+
+### Potential Alternative View for Departure Screen
 
 ![Trip6](https://imgur.com/eAXJYhr.png) 
 
@@ -53,15 +55,11 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 ***
  
-![Trip8](https://imgur.com/W15QGHH.png) 
+![Trip10](https://imgur.com/KCu7Rpe.png)
 
 ***
  
 ![Trip9](https://imgur.com/AZdjeLU.png) 
-
-***
- 
-![Trip10](https://imgur.com/KCu7Rpe.png)
 
 ***
 
