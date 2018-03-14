@@ -78,7 +78,7 @@ Every pull request must have the following:
 Reviewers assigned to pull requests need to address them (comment, approve, etc.) within one day of the pull requests' creation. 
 
 ## Making Issues for Tasks of a User Story 
-For sprints 4 to 6 (releases 2 and 3), separate issues will be made for each task of a user story issue. These task issues need to have the following:
+For sprints 4 to 6 (releases 2 and 3), separate issues will be made for each task of a feature-based user story issue (thusly excludes stories addressing documentation, design or testing concerns). These task issues need to have the following:
 
 * Reference the user story
 * Assignee (maximum 1 person for traceability). Otherwise, do not break apart the story issue into separate task issues
