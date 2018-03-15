@@ -130,7 +130,7 @@ Talked about the finalization of trip integration, which has been causing some i
 Talked about the progression of enhancement tasks and stumbling blocks experienced during the implementation attempts. Figured out ways to smooth conflicts and complications over.
 
 #### Thursday, March 15th
-Discussed consolidation of the implementation of tasks for the enhancement of trip planner user story as well as features that would be considered creating for the final release
+Discussed consolidation of the implementation of tasks for the enhancement of trip planner user story as well as features that would be considered creating for the final release.
 
 ## Sprint 5
 ## Sprint 6 (Release 3)
