@@ -35,7 +35,7 @@ Use ButterKnife to bind XML elements to Java variables
 ```java
 @BindView(R.id.id_of_thing) TextView textVariable;
 ```
-Do not use 
+Limit the use of the following 
 ```java
 variable.findViewById(R.id.id_of_thing)
 ```
@@ -65,7 +65,7 @@ Check [this](https://developer.android.com/training/constraint-layout/index.html
 
 # Team Policies
 
-The following policies will indicate the minimum requirements and expectations that are to be followed for project management and planning purposes. If these are not met, they will either be edited by monitors (team leader: **@amawai** and **@jadmalek**) or indicated as lacking wherever possible.
+The following policies will indicate the minimum requirements and expectations that are to be followed for project management and planning purposes. If these are not met, they will either be edited by monitors (team leader: **@amawai** and **@jadmalek**) or indicated as lacking wherever appropriate.
 
 ## Pull Requests
 Every pull request must have the following:
