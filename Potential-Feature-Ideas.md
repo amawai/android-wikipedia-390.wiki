@@ -1,3 +1,6 @@
+#### Continue reading an article i(will be done in sprint 6)
+Upon re-opening an article, enable the user to read an article in the particular place where they last left off.
+
 #### Private Browsing (will be done in sprint 5)
 Enter private mode, browse without having articles saved in history log
 
