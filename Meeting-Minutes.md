@@ -132,6 +132,9 @@ Talked about the progression of enhancement tasks and stumbling blocks experienc
 #### Thursday, March 15th
 Discussed consolidation of the implementation of tasks for the enhancement of trip planner user story as well as features that would be considered creating for the final release.
 
+#### Sunday, March 18th
+Planning for future features for Release 3 (sprint 5 and 6). Brief discussion about deadlines.
+
 ## Sprint 5
 ## Sprint 6 (Release 3)
 
