@@ -136,7 +136,7 @@ Discussed consolidation of the implementation of tasks for the enhancement of tr
 Planning for future features for Release 3 (sprint 5 and 6) and brief discussion about deadlines. Reflected on our shortcomings in the previous release and how to improve both our planning and development as a team moving forward.
 
 ## Sprint 5
-#### Friday, March 16th
+#### Monday, March 19th
 Played planning poker to assign story points for the user stories of Sprints 5 and 6 as well attributed risks and priorities to each user story. Discussed the scope and feasibility of the features that the team intends to implement.  
 
 ## Sprint 6 (Release 3)
