@@ -7,7 +7,7 @@ Enter private mode, browse without having articles saved in history log
 #### Share Saved Reading List (completed in sprint 3)
 Save items in reading lists and share them to external services
 
-#### Voiceover for an article (to be done in sprint 6)
+#### Voiceover for an article
 Be able to have an entire article or sections of an article read aloud to users
 
 #### Rating Articles
