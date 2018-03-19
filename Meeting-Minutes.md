@@ -130,11 +130,12 @@ Talked about the finalization of trip integration, which has been causing some i
 Talked about the progression of enhancement tasks and stumbling blocks experienced during the implementation attempts. Figured out ways to smooth conflicts and complications over.
 
 #### Thursday, March 15th
-Discussed consolidation of the implementation of tasks for the enhancement of trip planner user story as well as features that would be considered creating for the final release.
+Discussed consolidation of the implementation of tasks for the enhancement of trip planner user story as well as features that would be considered creating for the final release. Complications arose in the implementation of the Destination history task that led to it not being included in the trip planner feature for the second release. However, it was decided to continue working on said feature to finalize this feature's implementation along with working on two additional features for the next sprint. 
 
-#### Sunday, March 18th
-Planning for future features for Release 3 (sprint 5 and 6). Brief discussion about deadlines.
+#### Friday, March 16th
+Planning for future features for Release 3 (sprint 5 and 6) and brief discussion about deadlines. Reflected on our shortcomings in the previous release and how to improve both our planning and development as a team moving forward.
 
 ## Sprint 5
+
 ## Sprint 6 (Release 3)
 
