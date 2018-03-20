@@ -139,5 +139,8 @@ Planning for future features for Release 3 (sprint 5 and 6) and brief discussion
 #### Monday, March 19th
 Played planning poker to assign story points for the user stories of Sprints 5 and 6 as well attributed risks and priorities to each user story. Discussed the scope and feasibility of the features that the team intends to implement.  
 
+#### Tuesday, March 20th
+Assigned the tasks to team members, re-assessed risks/priorities per user story and decided to readjust user stories between Sprints 5 and 6 to account for higher risk user stories. Moved trip planner finalization to Sprint 6 and Article Reading Tracker to Sprint 5 as a result. 
+
 ## Sprint 6 (Release 3)
 
