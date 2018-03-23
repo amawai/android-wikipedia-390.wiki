@@ -63,9 +63,10 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 ### SET UP AND ENHANCEMENT OF THE TRIP PLANNER FEATURE
 
 ### Trip database 
+![Trip database](https://imgur.com/6ZSufnP.png)
 
 ### Trip class/fragment
-
+![Trip class/fragment](https://imgur.com/hT7XkI2.png)
 ### Date, destination and landmark picker implementations
 
 ### Trip integration controller and its associations with the trip class/fragment
