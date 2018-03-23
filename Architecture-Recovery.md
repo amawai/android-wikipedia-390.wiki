@@ -2,18 +2,24 @@ The following includes the architecture recovered from the Wikipedia android app
    
 **[Class Diagrams](#class-diagrams)**
 * [main](#main) 
-* [baseactivity](#baseactivity)   
+* [baseactivity](#baseactivity)  
+ 
 #### Release 1
 * [onthisday](#onthisday) 
 * [settingspreferenceloader](#settingspreferenceloader) 
 * [notifications](#notifications)   
+
 #### Release 2
 ##### Share Reading List
 * [Reading list database classes relevant to sharing implementation](#reading-list-database-classes-relevant-to-sharing-implementation)
 * [Single reading list changes](#single-reading-list-changes)
 * [Reading lists and reading list item view alterations](#reading-lists-and-reading-list-item-view-alterations)
+
 ##### Set Up and Enhancement of Trip Planner 
-...
+* [Trip database](#trip-database)
+* [Trip class/fragment](#trip-class-and-fragment)
+* [Date, destination and landmark picker implementations](#date-destination-and-landmark-picker-implementations)
+* [Trip integration controller and its associations with trip](#trip-integration-controller-and-its-associations-with-trip)
 
 **[Component Diagrams](#component-diagrams)**
 * [Overall View of Main Components](#overall-view-of-main-components) 
@@ -65,11 +71,14 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 ### Trip database 
 ![Trip database](https://imgur.com/6ZSufnP.png)
 
-### Trip class/fragment
-![Trip class/fragment](https://imgur.com/hT7XkI2.png)
-### Date, destination and landmark picker implementations
+### Trip class and fragment 
+![Trip class and fragment](https://imgur.com/hT7XkI2.png)
 
-### Trip integration controller and its associations with the trip class/fragment
+### Date, destination and landmark picker implementations
+![Date, destination and landmark picker implementations](https://imgur.com/sTjiGgO.png)
+
+### Trip integration controller and its associations with trip
+![Trip integration controller and its associations with trip](https://imgur.com/7kFhBru.png)
 
 # Component Diagrams
 
