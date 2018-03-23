@@ -142,5 +142,8 @@ Played planning poker to assign story points for the user stories of Sprints 5 a
 #### Tuesday, March 20th
 Assigned the tasks to team members, re-assessed risks/priorities per user story and decided to readjust user stories between Sprints 5 and 6 to account for higher risk user stories. Moved trip planner finalization to Sprint 6 and Article Reading Tracker to Sprint 5 as a result. 
 
+#### Friday, March 23rd
+Talked about the release 2 meeting, progress (and further splitting) of tasks of the user stories for Sprint 5 and made internal deadlines for the tasks in Sprint 5. 
+
 ## Sprint 6 (Release 3)
 
