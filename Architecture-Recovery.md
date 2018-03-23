@@ -6,6 +6,8 @@ The following includes the architecture recovered from the Wikipedia android app
 * [onthisday](#onthisday) 
 * [settingspreferenceloader](#settingspreferenceloader) 
 * [notifications](#notifications) 
+* [Reading list database classes relevant to sharing implementation](#reading-list-database-classes-relevant-to-sharing-implementation)
+* [Single reading list changes](#single-reading-list-changes)
 
 **[Component Diagrams](#component-diagrams)**
 * [Overall View of Main Components](#overall-view-of-main-components) 
@@ -18,8 +20,7 @@ The following includes the architecture recovered from the Wikipedia android app
 
 # Class Diagrams
 
-The class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, wikipedia/settings/settingspreferenceloader (as well as the basepreferenceloader) and wikipedia/notifications subdirectories were constructed as the classes therein will be altered for downstream feature implementations.  
-_Will add those for release 2, as indicated below._
+The class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, wikipedia/settings/settingspreferenceloader (as well as the basepreferenceloader), wikipedia/notifications, wikipedia/travel (specifically, subdirectories contained within will be depicted below) and wikipedia/readinglist (particular subdirectories within were modified) subdirectories were constructed as the classes therein will be altered for feature implementations.  
 
 ### main 
 ![mainClassDiagram](https://imgur.com/GJwVYt0.png)
@@ -42,7 +43,15 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 
 ## Release 2 Feature Main Architecture Additions 
 
-_Will illustrate the class diagrams for the travel package as well as those depicting the relevant changes made to implement the sharing of a reading list functionality._
+**SHARE READING LIST FEATURE**
+
+### Reading list database classes relevant to sharing implementation
+![Reading list database classes relevant to sharing implementation](https://imgur.com/qrDVmAJ.png)
+
+### Single reading list changes
+![Single reading list changes](https://imgur.com/LvV2unG.png)
+
+**Reading list item view and list of reading lists fragment augmentation**
 
 # Component Diagrams
 
