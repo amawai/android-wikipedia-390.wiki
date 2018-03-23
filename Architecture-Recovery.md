@@ -2,12 +2,15 @@ The following includes the architecture recovered from the Wikipedia android app
    
 **[Class Diagrams](#class-diagrams)**
 * [main](#main) 
-* [baseactivity](#baseactivity) 
+* [baseactivity](#baseactivity)   
+#### Release 1
 * [onthisday](#onthisday) 
 * [settingspreferenceloader](#settingspreferenceloader) 
-* [notifications](#notifications) 
+* [notifications](#notifications)   
+#### Release 2
 * [Reading list database classes relevant to sharing implementation](#reading-list-database-classes-relevant-to-sharing-implementation)
 * [Single reading list changes](#single-reading-list-changes)
+* [Reading lists and reading list item view alterations](#reading-lists-and-reading-list-item-view-alterations)
 
 **[Component Diagrams](#component-diagrams)**
 * [Overall View of Main Components](#overall-view-of-main-components) 
@@ -43,7 +46,7 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 
 ## Release 2 Feature Main Architecture Additions 
 
-**SHARE READING LIST FEATURE**
+### SHARE READING LIST FEATURE
 
 ### Reading list database classes relevant to sharing implementation
 ![Reading list database classes relevant to sharing implementation](https://imgur.com/qrDVmAJ.png)
@@ -51,7 +54,10 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 ### Single reading list changes
 ![Single reading list changes](https://imgur.com/LvV2unG.png)
 
-**Reading list item view and list of reading lists fragment augmentation**
+### Reading lists and reading list item view alterations
+![Reading lists and reading list item view alterations](https://imgur.com/1AS7Yx5.png)
+
+### SET UP AND ENHANCEMENT OF THE TRIP PLANNER FEATURE
 
 # Component Diagrams
 
