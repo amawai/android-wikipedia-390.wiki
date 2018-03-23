@@ -8,9 +8,12 @@ The following includes the architecture recovered from the Wikipedia android app
 * [settingspreferenceloader](#settingspreferenceloader) 
 * [notifications](#notifications)   
 #### Release 2
+##### Share Reading List
 * [Reading list database classes relevant to sharing implementation](#reading-list-database-classes-relevant-to-sharing-implementation)
 * [Single reading list changes](#single-reading-list-changes)
 * [Reading lists and reading list item view alterations](#reading-lists-and-reading-list-item-view-alterations)
+##### Set Up and Enhancement of Trip Planner 
+...
 
 **[Component Diagrams](#component-diagrams)**
 * [Overall View of Main Components](#overall-view-of-main-components) 
@@ -58,6 +61,14 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 ![Reading lists and reading list item view alterations](https://imgur.com/1AS7Yx5.png)
 
 ### SET UP AND ENHANCEMENT OF THE TRIP PLANNER FEATURE
+
+### Trip database 
+
+### Trip class/fragment
+
+### Date, destination and landmark picker implementations
+
+### Trip integration controller and its associations with the trip class/fragment
 
 # Component Diagrams
 
