@@ -94,6 +94,7 @@ For an interactive view of the prototype for the trip planner, check out the fol
 ***
 
 ![Article Translation - view translation](https://i.imgur.com/b3pCdE7.png)
+***
 
 ## State Tracking + Note Taking
 [Test out an animated version here!](https://pr.to/JR1T6D/)
@@ -113,6 +114,19 @@ For an interactive view of the prototype for the trip planner, check out the fol
 ***
 
 ![View, Edit or Delete Note](https://i.imgur.com/8TxUQmV.png)
+***
+
+##Private Browsing Mode
+
+![Enable private mode in settings](https://i.imgur.com/P8P2gP9.png)
+***
+![Search for an article](https://i.imgur.com/ShnOUQI.png)
+***
+![View an article in private mode](https://i.imgur.com/ihCpKDZ.png)
+***
+![View selected tabs in private mode](https://i.imgur.com/OK2SSJh.png)
+
+***
 
 # Sprint 6 (Release 3)
 
