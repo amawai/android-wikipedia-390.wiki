@@ -104,15 +104,15 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 ***
 
-![Write and Save the Note](https://i.imgur.com/mqpea58.png)
+![Write and Save the Note](https://i.imgur.com/JDQCTWs.png)
 
 ***
 
-![View Previously Saved Notes](https://i.imgur.com/qR0iMwa.png)
+![View Previously Saved Notes](https://i.imgur.com/OJ4deV1.png)
 
 ***
 
-![View, Edit or Delete Note](https://i.imgur.com/Z71lWEF.png)
+![View, Edit or Delete Note](https://i.imgur.com/8TxUQmV.png)
 
 # Sprint 6 (Release 3)
 
