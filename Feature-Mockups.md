@@ -116,7 +116,7 @@ For an interactive view of the prototype for the trip planner, check out the fol
 ![View, Edit or Delete Note](https://i.imgur.com/8TxUQmV.png)
 ***
 
-##Private Browsing Mode
+## Private Browsing Mode
 
 ![Enable private mode in settings](https://i.imgur.com/P8P2gP9.png)
 ***
