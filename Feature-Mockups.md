@@ -87,6 +87,17 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 # Sprint 5
 
+## Article Translation Workflow
+
+![Article Translation - select text](https://i.imgur.com/mOs9cqG.png)
+
+***
+
+![Article Translation - view translation](https://i.imgur.com/b3pCdE7.png)
+
+
+# Sprint 6 (Release 3)
+
 ## Search By Image Workflow
 
 ![Search By Image - icon](https://i.imgur.com/gAYGFNR.png)
@@ -98,14 +109,3 @@ For an interactive view of the prototype for the trip planner, check out the fol
 ***
 
 ![Search By Image - select image](https://i.imgur.com/2DHMh8t.png)
-
-## Article Translation Workflow
-
-![Article Translation - select text](https://i.imgur.com/mOs9cqG.png)
-
-***
-
-![Article Translation - view translation](https://i.imgur.com/b3pCdE7.png)
-
-
-# Sprint 6 (Release 3)
