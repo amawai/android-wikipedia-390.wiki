@@ -86,4 +86,11 @@ For an interactive view of the prototype for the trip planner, check out the fol
 ***
 
 # Sprint 5
+
+![Search By Image - icon](https://i.imgur.com/gAYGFNR.png)
+![Search By Image - open with](https://i.imgur.com/KhBLLHZ.png)
+![Search By Image - select image](https://i.imgur.com/2DHMh8t.png)
+
+
+
 # Sprint 6 (Release 3)
