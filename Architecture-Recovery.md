@@ -21,7 +21,7 @@ The following includes the architecture recovered from the Wikipedia android app
 * [Date, destination and landmark picker implementations](#date-destination-and-landmark-picker-implementations)
 * [Trip integration controller and its associations with trip](#trip-integration-controller-and-its-associations-with-trip)
 
-**[Component Diagrams](#component-diagrams)**
+**[Component Diagrams of Existing Components Recovered for Initial Architecture Comprehension](#component-diagrams)**
 * [Overall View of Main Components](#overall-view-of-main-components) 
 * [notifications Component](#notifications-component) 
 * [onthisday Component](#onthisday-component)   
