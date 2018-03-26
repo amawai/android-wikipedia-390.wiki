@@ -145,5 +145,9 @@ Assigned the tasks to team members, re-assessed risks/priorities per user story 
 #### Friday, March 23rd
 Talked about the release 2 meeting, progress (and further splitting) of tasks of the user stories for Sprint 5 and made internal deadlines for the tasks in Sprint 5. 
 
+#### Monday, March 26th
+Had release 2 meeting. Main feedback was to improve and have more unit tests, keep on commenting on PRs as well as issue numbering commits.   
+Afterwards, discussed sprint 5 user stories and team member task implementation for each. 
+
 ## Sprint 6 (Release 3)
 
