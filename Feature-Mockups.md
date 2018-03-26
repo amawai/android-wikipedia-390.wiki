@@ -141,3 +141,7 @@ For an interactive view of the prototype for the trip planner, check out the fol
 ***
 
 ![Search By Image - select image](https://i.imgur.com/2DHMh8t.png)
+
+## Finalization of Trip planner
+
+The mockups shown above, during sprints 3 and 4, will be used and adhered to for the completion of this feature. 
