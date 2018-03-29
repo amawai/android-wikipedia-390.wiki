@@ -149,5 +149,8 @@ Talked about the release 2 meeting, progress (and further splitting) of tasks of
 Had release 2 meeting. Main feedback was to improve and have more unit tests, keep on commenting on PRs as well as issue numbering commits.   
 Afterwards, discussed sprint 5 user stories and team member task implementation for each. 
 
+#### Wednesday, March 28th
+Went over the need to push some of the tasks and thus user stories onto the final sprint (as was initially expected). Also, discussed limitations and problems pertaining to current feature implementations.
+
 ## Sprint 6 (Release 3)
 
