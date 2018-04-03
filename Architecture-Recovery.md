@@ -30,6 +30,8 @@ The following includes the architecture recovered from the Wikipedia android app
 * [media Component](#media-component) 
 * [util Component](#util-component)
 
+#### Release 3
+
 # Class Diagrams
 
 The class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wikipedia/feed/onthisday, wikipedia/settings/settingspreferenceloader (as well as the basepreferenceloader), wikipedia/notifications, wikipedia/travel (specifically, subdirectories contained within will be depicted below) and wikipedia/readinglist (particular subdirectories within were modified) subdirectories were constructed as the classes therein have been altered for feature implementations.  
@@ -40,7 +42,7 @@ The class diagrams for the wikipedia/main, wikipedia/activity/baseactivity, wiki
 ### baseactivity
 ![baseActivityDiagram](https://imgur.com/Zh1sZnT.png) 
 
-## Release 1 Feature Main Architecture Additions 
+## Release 1 Features Main Architecture Additions 
 
 Changes were also made to the main and activity (namely the baseactivity.class java) packages shown above.
 
@@ -53,7 +55,7 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 ### notifications 
 ![notificationsClassDiagram](https://imgur.com/ndSlVAd.png)
 
-## Release 2 Feature Main Architecture Additions 
+## Release 2 Features Main Architecture Additions 
 
 ### SHARE READING LIST FEATURE
 
@@ -79,6 +81,8 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 
 ### Trip integration controller and its associations with trip
 ![Trip integration controller and its associations with trip](https://imgur.com/7kFhBru.png)
+
+## Release 3 Features Main Architecture Additions 
 
 # Component Diagrams
 
