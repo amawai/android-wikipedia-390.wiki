@@ -160,7 +160,7 @@ Re-played planning poker to assign story points for the user stories of Sprints 
 Met with the TA Max.    
 Main talking points:  
 -->Main issue that needs to be addressed with the last release was the lack of comprehensive unit tests (those that properly test the germane functionality). If it is infeasible to write unit tests for a particular class (fragment, activity, etc.), do not write insufficient ones just for the sake of it. Instead, opt to write valid espresso/UI tests if they are applicable.    
--->Insert acceptance tests not only in the user story and task issues but also in the PR for better readability and easier access
+-->Insert acceptance tests not only in the user story and task issues but also in the PR for better readability and easier access  
 -->Plan for Sprint 6 was approved (to finalize the trip planner and implement a search by image feature)
 
 Talked about further task/subtask divisions and ensured that team members are satisfied with the amount of worked needed to be done for the remainder of the sprint
