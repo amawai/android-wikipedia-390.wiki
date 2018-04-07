@@ -164,3 +164,6 @@ Main talking points:
 -->Plan for Sprint 6 was approved (to finalize the trip planner and implement a search by image feature)
 
 Talked about further task/subtask divisions and ensured that team members are satisfied with the amount of worked needed to be done for the remainder of the sprint
+
+#### Thursday, April 5th
+Discussed problems with travis static analysis setup for repository, progress on the new feature implementation and tasks to focus on initially for the trip planner finalization
