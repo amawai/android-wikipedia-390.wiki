@@ -167,3 +167,6 @@ Talked about further task/subtask divisions and ensured that team members are sa
 
 #### Thursday, April 5th
 Discussed problems with travis static analysis setup for repository, progress on the new feature implementation and tasks to focus on initially for the trip planner finalization
+
+#### Sunday, April 8th
+Talked about hurdles to implement search-by-image and compromises that may be made to complete the trip planner according to the task breakdown
