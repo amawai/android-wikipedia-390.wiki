@@ -170,3 +170,9 @@ Discussed problems with travis static analysis setup for repository, progress on
 
 #### Sunday, April 8th
 Talked about hurdles to implement search-by-image and compromises that may be made to complete the trip planner according to the task breakdown
+
+#### Tuesday, April 10th
+Discussed PR issues related to the static analysis integration and progress on task completion
+
+#### Thursday, April 12th
+Discussed importance of deadlines and the need to carry out the implementations as soon as possible. Also, discussed possible improvements to current level of unit testing
