@@ -144,4 +144,4 @@ For an interactive view of the prototype for the trip planner, check out the fol
 
 ## Finalization of Trip planner
 
-The mockups shown above, during sprints 3 and 4, will be used and adhered to for the completion of this feature. 
+The mockups shown above, during sprints 3 and 4, will be used as a basis for the completion of this feature. 
