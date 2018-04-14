@@ -32,6 +32,7 @@ The following includes the architecture recovered from the Wikipedia android app
 [Incognito Mode Architecture](#incognito-mode-architecture)
 
 ##### Article Image Search
+[Search for an Article by Image Architecture](#search-for-an-article-by-image-architecture)
 
 ##### Finalization of Trip Planner
 
@@ -104,6 +105,9 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 
 ### INCOGNITO MODE ARCHITECTURE
 ![Illustration of classes altered (no new core classes were introduced) to enable this feature's functionality](https://imgur.com/EIRRv1U.png)
+
+### SEARCH FOR AN ARTICLE BY IMAGE ARCHITECTURE
+![Portrayal of core classes that enable article image search](https://imgur.com/5lJVCRd.png)
 
 # Component Diagrams
 
