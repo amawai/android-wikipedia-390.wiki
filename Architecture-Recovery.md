@@ -21,6 +21,20 @@ The following includes the architecture recovered from the Wikipedia android app
 * [Date, destination and landmark picker implementations](#date-destination-and-landmark-picker-implementations)
 * [Trip integration controller and its associations with trip](#trip-integration-controller-and-its-associations-with-trip)
 
+#### Release 3
+##### Article Translator
+[Translation of Articles Architecture](#translation-of-articles-architecture)
+
+##### Article Note Taker and Tracker
+[Tracking and Note Taking of Articles Architecture](#tracking-and-note-taking-of-articles-architecture)
+
+##### Private Browsing
+[Incognito Mode Architecture](#incognito-mode-architecture)
+
+##### Article Image Search
+
+##### Finalization of Trip Planner
+
 **[Component Diagrams of Existing Components Recovered for Initial Architecture Comprehension](#component-diagrams)**
 * [Overall View of Main Components](#overall-view-of-main-components) 
 * [notifications Component](#notifications-component) 
@@ -29,8 +43,6 @@ The following includes the architecture recovered from the Wikipedia android app
 * [bridge and concurrency Components](#bridge-and-concurrency-components)
 * [media Component](#media-component) 
 * [util Component](#util-component)
-
-#### Release 3
 
 # Class Diagrams
 
@@ -83,6 +95,15 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 ![Trip integration controller and its associations with trip](https://imgur.com/7kFhBru.png)
 
 ## Release 3 Features Main Architecture Additions 
+
+### TRANSLATION OF ARTICLES ARCHITECTURE
+![Class diagram involving main classes Translator, TranslatorDialog, and ShareHandler](https://imgur.com/EvC6pe5.png)
+
+### TRACKING AND NOTE TAKING OF ARTICLES ARCHITECTURE
+![Depiction of the main classes involved with this feature and their interactions](https://imgur.com/uP5qWu2.png)
+
+### INCOGNITO MODE ARCHITECTURE
+![Illustration of classes altered (no new core classes were introduced) to enable this feature's functionality](https://imgur.com/EIRRv1U.png)
 
 # Component Diagrams
 
