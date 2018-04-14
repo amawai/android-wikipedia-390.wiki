@@ -35,6 +35,8 @@ The following includes the architecture recovered from the Wikipedia android app
 [Search for an Article by Image Architecture](#search-for-an-article-by-image-architecture)
 
 ##### Finalization of Trip Planner
+* [Landmark Improvements Architecture](#landmark-improvements-architecture)
+* [Destination Search History Architecture](#destination-search-history-architecture)
 
 **[Component Diagrams of Existing Components Recovered for Initial Architecture Comprehension](#component-diagrams)**
 * [Overall View of Main Components](#overall-view-of-main-components) 
@@ -109,6 +111,13 @@ Changes were also made to the main and activity (namely the baseactivity.class j
 ### SEARCH FOR AN ARTICLE BY IMAGE ARCHITECTURE
 ![Portrayal of core classes that enable article image search](https://imgur.com/5lJVCRd.png)
 
+## FINALIZATION OF TRIP PLANNER FEATURE
+
+### LANDMARK IMPROVEMENTS ARCHITECTURE
+![Alterations made to trip planner code to allow storage/retrieval and proper display of landmarks](https://imgur.com/CFrkGf2.png)
+
+### DESTINATION SEARCH HISTORY ARCHITECTURE
+![Modifications made to trip planner allow for implementation of destination search history](https://imgur.com/nliPhbb.png)
 # Component Diagrams
 
 The diagram below depicts a holistic view of the main components within the aforementioned wikipedia subdirectory deemed important to illustrate. As this is an overview, the changes made for feature implementations will mainly be depicted in the class diagrams above. 
