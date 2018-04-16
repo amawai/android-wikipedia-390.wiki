@@ -13,7 +13,7 @@ Be able to have an entire article or sections of an article read aloud to users
 #### Rating Articles (will not be done for releases within the 390 project)
 Do you like this article, think it's informational or find that the information is accurate? Give it a rating!
 
-#### Search by Image (to be done in sprint 6)
+#### Search by Image (completed in sprint 6)
 Take picture of something and IBM Watson API determines its identity and searches the item in wikipedia. Can be expanded to exclude explicit content.
 
 #### Safe Search (will not be done for releases within the 390 project)
